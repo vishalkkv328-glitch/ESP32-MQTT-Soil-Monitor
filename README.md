@@ -32,3 +32,22 @@ Sensor analog output to GPIO34, VCC to 3V3, GND to GND. Set your WiFi name and p
 
 ## Evidence
 Add `data.csv` and screenshots of the offline test here after running it.
+## Task 04 - Complete IoT System
+
+### Project
+ESP32 Soil Moisture Monitoring using MQTT and Adafruit IO.
+
+### System Flow
+ESP32 → Soil Moisture Sensor → WiFi → MQTT → Adafruit IO Dashboard.
+
+### Dashboard
+- Soil Moisture Gauge
+- Soil Moisture History Graph
+
+### Reliability
+- WiFi reconnection
+- MQTT reconnection
+- Offline data buffering
+
+### Power
+ESP32 powered through USB or regulated power supply.
